@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
+import Home from "./pages/home";
 import Profil1 from "./pages/Profil1";
 import Profil2 from "./pages/Profil2";
 import Profil3 from "./pages/Profil3";
