@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import foto1 from "../assets/foto1.jpeg";
 
-function Profil1() {
+function Lukito() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-100 via-white to-purple-100 py-10 px-4">
       <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
@@ -122,4 +122,4 @@ function Profil1() {
   );
 }
 
-export default Profil1;
+export default Lukito;
